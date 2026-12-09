@@ -430,3 +430,92 @@ figcaption {
         scroll-behavior: auto
     }
 }
+/* Full-width chapter bands: distinct sections without card clutter. */
+:root {
+    --band: #18242f;
+    --line: #354653;
+}
+
+.section.band {
+    width: 100%;
+    margin: 0;
+    padding-block: 100px;
+    border-top: 1px solid var(--line);
+    background: var(--bg);
+}
+
+.section.band-alt {
+    background: var(--band);
+}
+
+.section-heading {
+    margin-bottom: 32px;
+}
+
+.section-kicker {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 650;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    margin: 0 0 16px;
+}
+
+.section-kicker::after {
+    content: '';
+    display: block;
+    height: 2px;
+    width: 38px;
+    background: var(--accent);
+    margin-top: 16px;
+}
+
+.section-heading h2 {
+    margin: 0;
+}
+
+.hero {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    gap: clamp(32px, 7vw, 90px);
+}
+
+.portrait {
+    max-width: 360px;
+    min-width: 0;
+}
+
+.portrait img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+/* Keep figures fully visible, without cropping scientific plots. */
+.findings figure img {
+    background: #fff;
+    object-fit: contain;
+}
+
+#contact .section-heading {
+    margin-bottom: 24px;
+}
+
+@media (max-width: 850px) {
+    .section.band {
+        padding-block: 76px;
+    }
+}
+
+@media (max-width: 650px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+    .portrait {
+        justify-self: start;
+        max-width: 300px;
+    }
+    .section.band {
+        padding-block: 60px;
+    }
+}
