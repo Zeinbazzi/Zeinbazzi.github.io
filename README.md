@@ -8,13 +8,20 @@ Copy these files into the root of your existing repository, retaining your exist
 The portrait uses `assets/zein-photo.jpeg` (the original JPEG). Keep the exact case and extension.
 
 ## Gallery
-Add photographs to `assets/gallery/` and insert figures inside the `gallery-items` div in `index.html`:
+Four photographs are included. Original JPEGs remain in `assets/`; optimized WebP previews are in `assets/gallery/`. Clicking a photograph opens the original in a new tab.
+
+To add a photograph, place it in `assets/gallery/` and add a figure inside `gallery-items` in `index.html`:
 
 ```html
-<figure>
-    <img src="assets/gallery/conference.jpg" alt="Conference presentation" loading="lazy">
-    <figcaption>Conference name · Location · Year</figcaption>
+<figure class="gallery-item">
+    <a class="gallery-photo" href="assets/gallery/conference.jpg" target="_blank" rel="noopener">
+        <img src="assets/gallery/conference.jpg" alt="Conference presentation" loading="lazy">
+    </a>
+    <figcaption>
+        <strong>Conference name</strong>
+        <span>Location · Presentation</span>
+    </figcaption>
 </figure>
 ```
 
-The placeholder disappears automatically when gallery images are added. Research figures are included in `assets/images/` and displayed when the findings section is expanded.
+Research figures are included in `assets/images/` and displayed when the findings section is expanded.
