@@ -571,3 +571,51 @@ figcaption {
         gap: 32px;
     }
 }
+
+
+/* Compact, borderless achievement strip and project outcomes. */
+.achievement-strip {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    margin: 38px 0 0;
+    padding: 28px 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+}
+.achievement-strip dt {
+    color: var(--accent);
+    font-size: clamp(24px, 3vw, 36px);
+    font-weight: 650;
+    line-height: 1.2;
+    letter-spacing: -.04em;
+}
+.achievement-strip dd {
+    margin: 8px 0 0;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--muted);
+}
+#projects .project-result {
+    margin: 15px 0 0;
+    font-size: 15px;
+    line-height: 1.65;
+}
+.project-result strong {
+    color: var(--text);
+    font-weight: 600;
+}
+.project-result a {
+    display: inline-block;
+    margin-top: 6px;
+}
+.contact-separator {
+    color: var(--muted);
+    margin-inline: 8px;
+}
+@media (max-width: 650px) {
+    .achievement-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px 18px;
+    }
+}
