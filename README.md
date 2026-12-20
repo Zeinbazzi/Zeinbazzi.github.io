@@ -24,4 +24,14 @@ To add a photograph, place it in `assets/gallery/` and add a figure inside `gall
 </figure>
 ```
 
-Research figures are included in `assets/images/` and displayed when the findings section is expanded.
+Research figures remain in `assets/images/` for archival use; they are not displayed on the current website.
+
+
+## Optional CV download
+Once you have a current public-facing CV, save it as `assets/zein-bazzi-cv.pdf` and add this link inside the homepage `.actions` container, next to Explore my work:
+
+```html
+<a class="button" href="assets/zein-bazzi-cv.pdf" download>Download CV ↓</a>
+```
+
+No CV button is published until the PDF is available. Review the CV for private information before publishing it. The experience and publication counts are based on the existing portfolio and stated research experience; update them when needed.
