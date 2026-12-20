@@ -7,7 +7,7 @@
   <title>
    Zein Bazzi | Data &amp; Analytics
   </title>
-  <link href="style.css?v=11" rel="stylesheet"/>
+  <link href="style.css?v=12" rel="stylesheet"/>
  </head>
  <body>
   <a class="skip" href="#main">
@@ -152,85 +152,100 @@
       Selected projects demonstrating how I approach complex data, develop computational
       methods and deliver reproducible research outputs.
      </p>
-     <div class="grid three">
-      <article class="card project">
-       <span class="index">
-        DATA ANALYSIS
-       </span>
-       <h3>
-        Large-scale catalog analytics
-       </h3>
-       <p>
-        Constructed and analyzed a catalog of approximately 100,000 molecular clouds across 66 nearby galaxies.
-        Combined data processing, statistical analysis and visualization to characterize cloud populations
-        and investigate their evolution.
-       </p>
-       <div class="tags">
-        Python · NumPy · pandas · Statistical analysis · Visualization
-       </div>
-       <p class="project-result">
-        <strong>Outcome:</strong> A published cloud catalog and a subsequent study of cloud lifetimes.
-        <a href="https://doi.org/10.1051/0004-6361/202555925">View catalog publication ↗</a>
-       </p>
+     <div class="project-list">
+      <article class="portfolio-project">
+       <a class="project-link" href="https://doi.org/10.1051/0004-6361/202555925"
+          target="_blank" rel="noopener" aria-labelledby="project-catalog-title">
+        <div class="project-copy">
+         <span class="index">DATA ANALYSIS</span>
+         <h3 id="project-catalog-title">Large-scale catalog analytics</h3>
+         <p>
+          Constructed and analyzed a catalog of approximately 100,000 molecular clouds
+          across 66 nearby galaxies. Combined data processing, statistical analysis and
+          visualization to characterize cloud populations and investigate their evolution.
+         </p>
+         <div class="tags">Python · NumPy · pandas · Statistical analysis · Visualization</div>
+         <p class="project-result">
+          <strong>Outcome:</strong> A published cloud catalog and a subsequent study of cloud lifetimes.
+         </p>
+         <span class="project-action">View catalog publication <span aria-hidden="true">↗</span></span>
+        </div>
+        <div class="project-preview">
+         <img src="assets/images/PHANGS_JWST_Catalog_Table.webp"
+              alt="PHANGS-JWST molecular cloud catalog schema, including measurements, uncertainties and quality flags"
+              width="1824" height="2048" loading="lazy" decoding="async">
+        </div>
+       </a>
       </article>
-      <article class="card project">
-       <span class="index">
-        MACHINE LEARNING
-       </span>
-       <h3>
-        Scientific image segmentation
-       </h3>
-       <p>
-        Applied machine-learning and segmentation methods to identify molecular cloud structures
-        in complex astronomical images, turning imaging data into objects suitable for quantitative analysis.
-       </p>
-       <div class="tags">
-        Machine learning · Image processing · Clustering · Segmentation
-       </div>
-       <p class="project-result">
-        <strong>Outcome:</strong> Object identification and characterization for large-scale scientific analysis.
-       </p>
+
+      <article class="portfolio-project">
+       <a class="project-link" href="https://doi.org/10.1051/0004-6361/202555925"
+          target="_blank" rel="noopener" aria-labelledby="project-segmentation-title">
+        <div class="project-copy">
+         <span class="index">MACHINE LEARNING</span>
+         <h3 id="project-segmentation-title">Scientific image segmentation</h3>
+         <p>
+          Applied machine-learning and segmentation methods to identify molecular cloud structures
+          in complex astronomical images, turning imaging data into objects suitable for quantitative analysis.
+         </p>
+         <div class="tags">Machine learning · Image processing · Clustering · Segmentation</div>
+         <p class="project-result">
+          <strong>Outcome:</strong> Object identification and characterization for large-scale scientific analysis.
+         </p>
+         <span class="project-action">View segmentation research <span aria-hidden="true">↗</span></span>
+        </div>
+        <div class="project-preview">
+         <img src="assets/images/NGC1566_clustering.webp"
+              alt="NGC 1566 infrared image alongside a segmentation map identifying 4,793 molecular clouds"
+              width="2048" height="1418" loading="lazy" decoding="async">
+        </div>
+       </a>
       </article>
-      <article class="card project">
-       <span class="index">
-        DATA ENGINEERING
-       </span>
-       <h3>
-        Reproducible pipelines
-       </h3>
-       <p>
-        Developed computational workflows that connect scientific data processing, analysis and
-        visualization. Used version control, automation and testing practices to support reproducibility
-        and maintainability.
-       </p>
-       <div class="tags">
-        Python · Git · GitHub Actions · CI/CD · Testing
-       </div>
-       <p class="project-result">
-        <strong>Outcome:</strong> Repeatable analysis workflows supporting consistent research outputs.
-       </p>
+
+      <article class="portfolio-project">
+       <a class="project-link project-text-only" href="#research"
+          aria-labelledby="project-pipelines-title">
+        <div class="project-copy">
+         <span class="index">DATA ENGINEERING</span>
+         <h3 id="project-pipelines-title">Reproducible pipelines</h3>
+         <p>
+          Developed computational workflows that connect scientific data processing, analysis and
+          visualization. Used version control, automation and testing practices to support reproducibility
+          and maintainability.
+         </p>
+         <div class="tags">Python · Git · GitHub Actions · CI/CD · Testing</div>
+         <p class="project-result">
+          <strong>Outcome:</strong> Repeatable analysis workflows supporting consistent research outputs.
+         </p>
+         <span class="project-action">View research outputs <span aria-hidden="true">↓</span></span>
+        </div>
+       </a>
+      </article>
+
+      <article class="portfolio-project portfolio-featured">
+       <a class="project-link" href="https://github.com/Astroua/SCIMES/tree/new_version"
+          target="_blank" rel="noopener" aria-labelledby="project-scimes-title">
+        <div class="project-copy">
+         <span class="index">FEATURED OPEN-SOURCE CONTRIBUTION</span>
+         <h3 id="project-scimes-title">SCIMES</h3>
+         <p class="project-subtitle">Spectral Clustering for Interstellar Molecular Emission Segmentation</p>
+         <p>
+          My main open-source contribution is to SCIMES, a Python package that combines
+          hierarchical segmentation and spectral clustering to identify molecular cloud structures
+          in astronomical data. This work connects scientific software development with practical
+          large-scale image analysis.
+         </p>
+         <div class="tags">Python · Scientific computing · Clustering · Image segmentation</div>
+         <span class="project-action">Explore the SCIMES source code <span aria-hidden="true">↗</span></span>
+        </div>
+        <div class="project-preview">
+         <img src="assets/images/SCIMES_NGC0628_LinkedIn_Thumbnail.webp"
+              alt="SCIMES new_version code showing spectral embedding and parallel cluster evaluation alongside the NGC 0628 cloud comparison"
+              width="1600" height="900" loading="lazy" decoding="async">
+        </div>
+       </a>
       </article>
      </div>
-     <article class="card project" style="margin-top: 2rem;">
-      <span class="index">
-       FEATURED OPEN-SOURCE CONTRIBUTION
-      </span>
-      <h3>
-       SCIMES — Spectral Clustering for Interstellar Molecular Emission Segmentation
-      </h3>
-      <p>
-       My main open-source contribution is to SCIMES, a Python package that combines
-       hierarchical segmentation and spectral clustering to identify molecular cloud structures
-       in astronomical data. This work connects scientific software development with practical
-       large-scale image analysis. The linked development branch provides access to the source code.
-      </p>
-      <div class="tags">
-       Python · Scientific computing · Clustering · Image segmentation
-      </div>
-      <a class="button sectionlink" href="https://github.com/Astroua/SCIMES/tree/new_version">
-       Explore the SCIMES source code ↗
-      </a>
-     </article>
     </div>
    </section>
    <section class="section band band-alt" id="research">
