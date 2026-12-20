@@ -792,3 +792,20 @@ figcaption {
         transform: none;
     }
 }
+
+/* Gentle, reversible project-image zoom on pointer hover. */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+    #projects .project-preview {
+        overflow: visible;
+    }
+
+    #projects .project-preview img {
+        transform: scale(1);
+        transform-origin: center;
+        transition: transform 230ms ease;
+    }
+
+    #projects .project-preview:hover img {
+        transform: scale(1.06);
+    }
+}
